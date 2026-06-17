@@ -1,0 +1,216 @@
+/* About Hero */
+.about-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: white;
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.about-hero h1 span {
+  color: #e94560;
+}
+
+.about-hero p {
+  font-size: 18px;
+  color: #aaaaaa;
+}
+
+/* About Content */
+.about-content {
+  display: flex;
+  gap: 60px;
+  padding: 80px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.about-highlights {
+  display: flex;
+  gap: 40px;
+  margin-top: 36px;
+  flex-wrap: wrap;
+}
+
+.highlight h3 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #e94560;
+  margin-bottom: 6px;
+}
+
+.highlight p {
+  color: #666666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.image-placeholder {
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  border-radius: 16px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+  color: white;
+}
+
+.image-placeholder p {
+  font-size: 18px;
+  color: #aaaaaa;
+  margin-top: 20px;
+}
+
+/* Mission Vision */
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 80px 40px;
+  background: #f8f9fa;
+  max-width: 100%;
+}
+
+.mv-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px 30px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.mv-card:hover {
+  transform: translateY(-6px);
+}
+
+.mv-card span {
+  font-size: 48px;
+}
+
+.mv-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 16px 0 12px;
+}
+
+.mv-card p {
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* About Services */
+.about-services {
+  padding: 80px 40px;
+  background: white;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+
+.section-header p {
+  font-size: 16px;
+  color: #666666;
+}
+
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.service-item {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a2e;
+  border-left: 4px solid #e94560;
+  transition: transform 0.3s;
+}
+
+.service-item:hover {
+  transform: translateX(6px);
+}
+
+/* About CTA */
+.about-cta {
+  background: linear-gradient(135deg, #1a1a2e, #0f3460);
+  color: white;
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.about-cta h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.about-cta p {
+  font-size: 18px;
+  color: #aaaaaa;
+  margin-bottom: 36px;
+}
+
+.btn-primary {
+  background-color: #e94560;
+  color: white;
+  padding: 14px 36px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #c73652;
+}
